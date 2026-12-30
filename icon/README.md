@@ -1,1 +1,1 @@
-![Hayati App Icon](../apple-touch-icon.png)
+![Hayati App Icon](../apple-touch-icon.PNG)
